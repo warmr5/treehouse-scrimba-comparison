@@ -1,6 +1,6 @@
 # Team Treehouse vs Scrimba: Which One Fits Your Goal, What Each Costs Per Year, and When the $199 Techdegree Is Worth It (Plan Table Included)
 
-# in the curriculum? Treehouse is the pick, and the Techdegree at $199 a month is the only tier that includes the review part. You want a current JavaScript stack (React, Next.js, TypeScript, AI engineering) plus roughly two dozen complete courses you can take free before paying? Scrimba fits better. You just want a structured video library at the lowest monthly price? Treehouse Courses costs $25 a month and does exactly that, with the coding practice kept outside the video player.
+in the curriculum? Treehouse is the pick, and the Techdegree at $199 a month is the only tier that includes the review part. You want a current JavaScript stack (React, Next.js, TypeScript, AI engineering) plus roughly two dozen complete courses you can take free before paying? Scrimba fits better. You just want a structured video library at the lowest monthly price? Treehouse Courses costs $25 a month and does exactly that, with the coding practice kept outside the video player.
 
 Below is the full plan breakdown with current prices, the real annual cost on both platforms, and the cases where neither subscription is the right purchase.
 
